@@ -2,7 +2,7 @@
 
 **Turn any rough idea into a deck that people act on. Four free skills for Claude Code.**
 
-Version 0.2.0. See the [changelog](CHANGELOG.md).
+Version 0.2.1. See the [changelog](CHANGELOG.md).
 
 Most decks inform. Then the audience nods and does nothing. These skills build the deck around the decision you want, so a busy reader can say yes.
 
@@ -85,7 +85,11 @@ Three ideas from public consulting practice, in plain words.
 | slide-flow | Reads the titles alone and checks every problem has an answer | Storyboarding, MECE |
 | slide-bullets | Proves each title and sources every number | Pyramid evidence layer |
 
-Two honest notes. We found no official method documents from McKinsey, BCG or Bain, so this follows widely taught practice from public guides. And when the news is bad, think twice before leading with it. The skills ask whether the news is good or bad and adjust the opening.
+Where this comes from, and how far to trust it.
+
+- **The logic is Barbara Minto's.** Answer first, supporting reasons underneath, and the Situation, Complication, Question, Answer opener are her published method. The primary source is her book, [The Minto Pyramid Principle](https://openlibrary.org/books/OL826874M/The_Minto_pyramid_principle). Our four skills are a simplified application of it, so check the book if you want the original.
+- **These are not official firm methods.** McKinsey, BCG and Bain are not involved, and we are not affiliated with any of them. Nothing here claims to be how a particular firm builds its decks.
+- **The bad news step is a judgment call.** For bad news, the skills put what happened and what you are doing about it before the ask. Business writing courses commonly suggest context first when news is unexpected or has a big impact, and a direct opening when the audience wants brevity. We found no large study that settles which works better, so treat this as a sensible default and change it if you know your audience.
 
 ## See it work
 
@@ -103,10 +107,6 @@ Two honest notes. We found no official method documents from McKinsey, BCG or Ba
 - It checks logic, not facts. Check every `[UNVERIFIED]` number before you present
 - Built and used in Claude Code. The files are plain Markdown, so other tools that read `SKILL.md` files may work, but that is untested
 - The story method comes from consulting practice. This project is not affiliated with any consulting firm
-
-## Credits
-
-The decision idea (Need, Want, Belief) is adapted from [Josh Brindley's video](https://youtu.be/JUrgXgN7Oso). The answer-first logic and the Situation, Complication, Question, Answer opener come from the Pyramid Principle by Barbara Minto. We shortened the opener to Situation, Complication, Resolution. Any mistakes are ours.
 
 ## About Furtherlab
 

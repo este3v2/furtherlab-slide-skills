@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-07)
+
+- Rewrote the README note on sources and the bad news step, so it claims only what we could support
+- Removed the Credits section
+
 ## 0.2.0 (2026-12-07)
 
 - Added a Question step to the storyline (Situation, Complication, Question, Resolution)
