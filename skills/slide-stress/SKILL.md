@@ -1,6 +1,6 @@
 ---
 name: slide-stress
-description: Stress-test every slide title against five tests and rewrite the weak ones. Use when someone wants action titles checked, weak presentation titles rewritten, or a ghost deck sharpened. Step 2 of 4 in the slide skills.
+description: Stress-test every slide title against six tests and rewrite the weak ones. Use when someone wants action titles checked, weak presentation titles rewritten, or a ghost deck sharpened. Step 2 of 4 in the slide skills.
 ---
 
 # slide-stress (step 2 of 4)
@@ -18,7 +18,7 @@ Input `deck/ghost-deck.md` (or titles pasted in chat). Output `deck/stress-test.
 7. If the user says "go", accept every default, skip every question and checkpoint, and show only the final result.
 8. Tags carry through every step. `(to test)` is a claim waiting for evidence. `[assumed]` is something added that the draft never said. `[UNVERIFIED]` is a number with no source.
 
-## The five tests
+## The six tests
 
 | Test | Question | Fail example |
 |---|---|---|
@@ -27,6 +27,7 @@ Input `deck/ghost-deck.md` (or titles pasted in chat). Output `deck/stress-test.
 | Standalone | Does it make sense out of context? | Cost reduction |
 | Audience | Does it matter to this audience? | Sales update |
 | Decision link | Does it move them toward Need, Want, Belief or the decision? | Our company at a glance |
+| Content | Does it say the actual finding, not just a category? | We have three problems |
 
 ## Steps
 

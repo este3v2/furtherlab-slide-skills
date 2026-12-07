@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-12-07)
+
+- Added a sixth title test, Content, that fails titles naming a category without the finding
+- Added a group size limit and an opening-facts check to `slide-flow`
+- The Situation may now state only facts the audience already accepts
+- `slide-ghost` offers to resume when a `deck/` folder already exists
+
 ## 0.2.1 (2026-12-07)
 
 - Rewrote the README note on sources and the bad news step, so it claims only what we could support

@@ -2,7 +2,7 @@
 
 **Turn any rough idea into a deck that people act on. Four free skills for Claude Code.**
 
-Version 0.2.1. See the [changelog](CHANGELOG.md).
+Version 0.3.0. See the [changelog](CHANGELOG.md).
 
 Most decks inform. Then the audience nods and does nothing. These skills build the deck around the decision you want, so a busy reader can say yes.
 
@@ -19,7 +19,7 @@ Made by [Furtherlab](https://cal.com/esteban-pinto-y6wpix/30min), practical AI f
 | Skill | What it does | You get |
 |---|---|---|
 | `/slide-ghost` | Reads your draft and writes the deck outline. Every title is a conclusion. The deck ends on a clear decision | `deck/ghost-deck.md` |
-| `/slide-stress` | Tests each title five ways and rewrites the weak ones | `deck/stress-test.md` |
+| `/slide-stress` | Tests each title six ways and rewrites the weak ones | `deck/stress-test.md` |
 | `/slide-flow` | Reads the titles in order, finds gaps and slides that do not belong, fixes the order | `deck/flow-check.md` |
 | `/slide-bullets` | Writes the proof under each title, tags every number with its source and prepares the tough questions | `deck/bullets-check.md` |
 
@@ -61,7 +61,8 @@ The deck follows a simple story. **Situation** is the problem and its cost. **Co
 
 ## What the skills enforce
 
-- Every title says a conclusion, never a topic
+- Every title says a conclusion, never a topic, and a title that only names a category ("three problems") fails
+- No section runs past four slides, and the opening states only what the audience already accepts
 - Reading only the titles gives the whole argument
 - Every complication has an answer, and no slide is an orphan
 - One claim per slide

@@ -24,6 +24,8 @@ Input `deck/stress-test.md` (fallback `deck/ghost-deck.md`). Output `deck/flow-c
 |---|---|
 | Read alone | The titles top to bottom give the full argument |
 | Order | Problem and cost first, then complications, then resolutions. No background opener |
+| Opening facts | The Situation slide states only what the audience already accepts. Anything new moves to a complication |
+| Group size | No section has more than 4 slides, and never more than 7. Group them under a higher claim if it does |
 | Match | Every complication has a resolution, and nothing resolves a problem never named |
 | Need, Want, Belief | Each is carried by at least one slide |
 | One claim | No title joins two separate ideas. Two measures of one thing ("$25k and 3 weeks") are fine, and so are the executive summary and the decision slide |

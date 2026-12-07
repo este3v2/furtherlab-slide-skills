@@ -25,14 +25,14 @@ People act only when three things are true. **Need** (something is broken and ig
 
 ## Steps
 
-1. **Get the draft.** Tip for first-timers, say "go" at any point to accept every default. If no draft was given, ask: "Paste your idea or give me a file path. Rough is fine."
+1. **Resume or start.** If a `deck/` folder already exists, say which files are in it and offer to continue at the next missing step. Otherwise get the draft. Tip for first-timers, say "go" at any point to accept every default. If no draft was given, ask: "Paste your idea or give me a file path. Rough is fine."
 2. **Read the draft first.** If it already states the audience, decision or size, say "Found in your draft: X. Right?" instead of asking. Then ask only what is missing, in this order
    - "Who will see this?" (default: a senior decision maker in your organisation)
    - "What decision do you want from them?" (default: approval to go ahead). If there is no decision, say it is an update and keep the deck short.
    - "Roughly how many slides?" (default: 8)
    - "Is this good news or bad news for them?" (default: good). For bad news, slide 1 states what happened and what you are doing about it before the ask.
 3. **Write the spine in four lines**
-   - **S** Situation. The problem plus the cost of leaving it. Never background the audience already knows.
+   - **S** Situation. The problem plus the cost of leaving it. State only facts the audience already accepts, and put anything new in C. Never background they already know.
    - **C** Complications. What stands between them and the outcome. Name segments, numbers, constraints.
    - **Q** Question. The one question that S and C raise in the audience's mind.
    - **R** Resolution. The answer to Q. It resolves each complication named in C.
