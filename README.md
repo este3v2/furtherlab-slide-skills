@@ -29,7 +29,7 @@ your idea -> /slide-ghost -> /slide-stress -> /slide-flow -> /slide-bullets -> y
 
 ## How it works
 
-You do not fill in a form. Each skill reads what you already have and asks only what is missing, one question at a time, with a default you can accept by saying "ok". Before it saves anything, it shows you the result and asks one question. You stay in control of every step.
+You do not fill in a form. Each skill reads what you already have and asks only what is missing, one question at a time, with a default you can accept by saying "ok". Before it saves anything, it shows you the result and asks one question. You stay in control of every step. In a hurry? Say "go" and it accepts every default and shows only the final result.
 
 ## Quick start
 
@@ -55,7 +55,7 @@ People act when three things are true.
 | **Want** | The outcome helps them |
 | **Belief** | This choice will get them there |
 
-The deck follows a simple story. **Situation** is the problem and its cost. **Complication** is what stands in the way. **Resolution** answers each complication. The last slide offers two real options, your idea or doing nothing, so you move the business forward whichever they pick.
+The deck follows a simple story. **Situation** is the problem and its cost. **Complication** is what stands in the way. **Question** is what those two make the audience ask. **Resolution** answers it, one answer for each complication. The last slide offers two real options, your idea or doing nothing, so you move the business forward whichever they pick.
 
 ## What the skills enforce
 
@@ -63,9 +63,27 @@ The deck follows a simple story. **Situation** is the problem and its cost. **Co
 - Reading only the titles gives the whole argument
 - Every complication has an answer, and no slide is an orphan
 - One claim per slide
-- Every number carries a source, or is marked `[UNVERIFIED]`. The skills never invent figures
+- Every number carries a source, or is marked `[UNVERIFIED]`. The skills never invent figures, and they flag numbers that do not add up
+- Anything they add that your draft never said is tagged `[assumed]`
 - The deck ends on a decision with the cost of doing nothing
 - Three to five tough questions are prepared in an appendix
+
+## How these skills are built
+
+Three ideas from public consulting practice, in plain words.
+
+1. **Answer first.** Lead with your conclusion, then the reasons, then the evidence. Busy readers decide from the top.
+2. **Titles that conclude.** Each title says what the slide means. Read only the titles and you get the full argument.
+3. **A story with a question in it.** Situation, Complication, the Question they raise, then the Answer. We shorten this to Situation, Complication, Resolution and add a decision slide at the end.
+
+| Skill | Does this | Comes from |
+|---|---|---|
+| slide-ghost | Drafts the answer-first storyline as a hypothesis | Pyramid Principle, SCQA |
+| slide-stress | Tests each title | Action-title practice |
+| slide-flow | Reads the titles alone and checks every problem has an answer | Storyboarding, MECE |
+| slide-bullets | Proves each title and sources every number | Pyramid evidence layer |
+
+Two honest notes. We found no official method documents from McKinsey, BCG or Bain, so this follows widely taught practice from public guides. And when the news is bad, think twice before leading with it. The skills ask whether the news is good or bad and adjust the opening.
 
 ## See it work
 
@@ -86,7 +104,7 @@ The deck follows a simple story. **Situation** is the problem and its cost. **Co
 
 ## Credits
 
-The decision idea (Need, Want, Belief) and the Situation, Complication, Resolution story are adapted from [Josh Brindley's video](https://youtu.be/JUrgXgN7Oso) and from the Pyramid Principle by Barbara Minto. Any mistakes are ours.
+The decision idea (Need, Want, Belief) is adapted from [Josh Brindley's video](https://youtu.be/JUrgXgN7Oso). The answer-first logic and the Situation, Complication, Question, Answer opener come from the Pyramid Principle by Barbara Minto. We shortened the opener to Situation, Complication, Resolution. Any mistakes are ours.
 
 ## About Furtherlab
 
