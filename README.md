@@ -2,6 +2,8 @@
 
 **Turn any rough idea into a deck that people act on. Four free skills for Claude Code.**
 
+Version 0.2.0. See the [changelog](CHANGELOG.md).
+
 Most decks inform. Then the audience nods and does nothing. These skills build the deck around the decision you want, so a busy reader can say yes.
 
 Made by [Furtherlab](https://cal.com/esteban-pinto-y6wpix/30min), practical AI for small teams.
